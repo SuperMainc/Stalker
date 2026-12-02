@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "ads": {
+    "enabled": true,
+    "admob": {
+      "appOpen": "ca-app-pub-1372754592330079/5988366721",
+      "banner": "ca-app-pub-1372754592330079/6642972845",
+      "interstitial": "ca-app-pub-1372754592330079/1870204490",
+      "rewarded": "ca-app-pub-1372754592330079/8891355526",
+      "native": "ca-app-pub-1372754592330079/4576258886"
+    },
+    "levelPlay": {
+      "enabled": true,
+      "appKey": "2905a4ee5",
+      "banner": "gpnx6c9est6sbu7w",
+      "interstitial": "tlqmc3q2u6cbadzb",
+      "rewarded": "qmi3c6dhzfdlzyo3",
+      "native": "1p7o1djjf9f5mmqv"
+    },
+    "frequency": {
+      "interstitialEveryNBreaks": 1,
+      "interstitialCooldownSeconds": 15,
+      "interstitialMaxPerSession": 100,
+      "noInterstitialFirstSeconds": 0,
+      "fullscreenGapSeconds": 8,
+      "appOpenCooldownSeconds": 45,
+      "appOpenMaxPerSession": 50,
+      "appOpenMinBackgroundSeconds": 10,
+      "appOpenOnSplash": true,
+      "appOpenSkipFirstLaunch": false,
+      "nativeEveryMin": 3,
+      "nativeEveryMax": 6,
+      "importGateMin": 1,
+      "importGateMax": 3,
+      "loadRetrySeconds": 45,
+      "nativeRetrySeconds": 45,
+      "bannerRetryBaseSeconds": 45,
+      "bannerRetryMaxSeconds": 300,
+      "bannerMaxHeightDp": 64,
+      "adMaxAgeMinutes": 50,
+      "externalFlowWindowSeconds": 6,
+      "appOpenSkipAfterExternal": true,
+      "importGateNeedsReadyAd": true
+    },
+    "content": {
+      "maxAdContentRating": "PG",
+      "childDirected": false,
+      "underAgeOfConsent": false,
+      "testDeviceIds": [],
+      "forceEeaForTesting": false
+    }
+  },
+  "economy": {
+    "dailyBonus": 3,
+    "rewardedDiamonds": 3,
+    "rewardedPerDay": 5,
+    "rewardedCooldownSeconds": 120,
+    "vipDefaultPrice": 5
+  },
+  "privacyPolicyUrl": "https://sites.google.com/view/supermodsprivacypolicy/",
+  "contactEmail": "supermodforpe@gmail.com",
+  "theme": {
+    "preset": "toxic"
+  }
+}

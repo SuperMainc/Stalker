@@ -3283,24 +3283,6 @@
       "vipmod": false
     },
     {
-      "idmod": "blurrys-java-beta",
-      "titlemod": "Blurry's Java PvP",
-      "categorymod": "players",
-      "ratingmod": 4.9,
-      "reviewsmod": 2466,
-      "shortInfomod": "Players | 0.7 MB",
-      "descriptionmod": "A recreation of Java's combat system for Minecraft Bedrock Includes timed hits, cooldowns, improved knockback, and QOL features.  Created by Catalyst Interactive.",
-      "versionmod": "26.10",
-      "sizemod": "0.7 MB",
-      "authormod": "BlurryFACE",
-      "imagesmod": [
-        "https://media.forgecdn.net/attachments/1082/76/minecraft_2024-08-27_22-49-59_-_trim.gif"
-      ],
-      "downloadUrlmod": "https://edge.forgecdn.net/files/7907/509/Blurry%27s%20Java%20PvP%202.1%20(Beta%204).mcaddon",
-      "gameVersionmod": "Bedrock 26.10",
-      "vipmod": false
-    },
-    {
       "idmod": "java-combat",
       "titlemod": "Java Combat+",
       "categorymod": "players",
